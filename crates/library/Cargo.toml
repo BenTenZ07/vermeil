@@ -1,0 +1,23 @@
+[package]
+name = "vermeil-library"
+version.workspace = true
+edition.workspace = true
+description = "Local music library: scanning, metadata, artwork, database"
+
+[dependencies]
+serde.workspace = true
+anyhow.workspace = true
+log.workspace = true
+crossbeam-channel.workspace = true
+parking_lot.workspace = true
+rusqlite = { version = "0.44", features = ["bundled"] }
+lofty = "0.26"
+rayon = "1"
+walkdir = "2"
+notify = "8"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp", "gif", "bmp"] }
+blake3 = "1"
+unicode-normalization = "0.1"
+
+[dev-dependencies]
+tempfile = "3"

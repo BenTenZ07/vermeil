@@ -1,0 +1,9 @@
+* text=auto
+*.flac binary
+*.wav binary
+*.aiff binary
+*.m4a binary
+*.mp3 binary
+*.aac binary
+*.ogg binary
+*.opus binary

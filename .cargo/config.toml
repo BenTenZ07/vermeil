@@ -1,0 +1,4 @@
+# libopus is compiled with CMake. This is the copy bundled with Visual Studio
+# Build Tools; an existing CMAKE variable wins over it.
+[env]
+CMAKE = "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe"
