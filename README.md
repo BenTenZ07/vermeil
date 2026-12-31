@@ -81,3 +81,7 @@ The installer is written to `target\release\bundle\nsis`.
 | `ui` | Interface (Svelte, TypeScript) |
 
 Set `VERMEIL_DATA` to a folder to run with separate data, which is useful for testing.
+
+## Licence
+
+Vermeil is released under the [MIT License](LICENSE). The libraries and font it uses keep their own licences.
